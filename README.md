@@ -14,13 +14,13 @@ Discover the models currently trending on [Hugging Face](https://huggingface.co/
 <!-- TRENDING-AI-MODELS:START -->
 | # | Model | Task | Downloads (30d) | Likes |
 |:--:|---|---|---:|---:|
-| 1 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Image Text To Text | 264,829 | 7,175 |
-| 2 | [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | Image Text To Text | 206 | 957 |
-| 3 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Text Generation | 41 | 855 |
-| 4 | [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | Text Generation | 793,413 | 1,162 |
-| 5 | [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | — | 1,033,077 | 1,647 |
+| 1 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Text Generation | 3,035 | 1,783 |
+| 2 | [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | Image Text To Text | 5,610 | 1,435 |
+| 3 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Image Text To Text | 286,752 | 3,943 |
+| 4 | [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | Text Generation | 881,090 | 1,090 |
+| 5 | [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | Image To Image | 5,452 | 574 |
 
-<sub>Source: [Hugging Face Trending Models](https://huggingface.co/models?sort=trending) · Updated: 2026-12-02 UTC. Downloads reflect the Hub API reporting window.</sub>
+<sub>Source: [Hugging Face Trending Models](https://huggingface.co/models?sort=trending) · Updated: 2026-12-03 UTC. Downloads reflect the Hub API reporting window.</sub>
 <!-- TRENDING-AI-MODELS:END -->
 
 
