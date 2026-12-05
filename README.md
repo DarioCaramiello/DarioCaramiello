@@ -14,13 +14,13 @@ Discover the models currently trending on [Hugging Face](https://huggingface.co/
 <!-- TRENDING-AI-MODELS:START -->
 | # | Model | Task | Downloads (30d) | Likes |
 |:--:|---|---|---:|---:|
-| 1 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Image Text To Text | 12 | 3,596 |
-| 2 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Text Generation | 10,312 | 2,162 |
-| 3 | [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | Image Text To Text | 20,060 | 1,728 |
-| 4 | [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | Image Text To Text | 0 | 1,137 |
-| 5 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Image Text To Text | 300,528 | 4,103 |
+| 1 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Image Text To Text | 63,617 | 4,934 |
+| 2 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Text Generation | 20,274 | 2,321 |
+| 3 | [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | Image Text To Text | 24,016 | 1,886 |
+| 4 | [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | Image Text To Text | 7,423,061 | 1,696 |
+| 5 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Image Text To Text | 335,645 | 3,976 |
 
-<sub>Source: [Hugging Face Trending Models](https://huggingface.co/models?sort=trending) · Updated: 2026-12-04 UTC. Downloads reflect the Hub API reporting window.</sub>
+<sub>Source: [Hugging Face Trending Models](https://huggingface.co/models?sort=trending) · Updated: 2026-12-05 UTC. Downloads reflect the Hub API reporting window.</sub>
 <!-- TRENDING-AI-MODELS:END -->
 
 
