@@ -14,13 +14,13 @@ Discover the models currently trending on [Hugging Face](https://huggingface.co/
 <!-- TRENDING-AI-MODELS:START -->
 | # | Model | Task | Downloads (30d) | Likes |
 |:--:|---|---|---:|---:|
-| 1 | [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | Automatic Speech Recognition | 0 | 3,572 |
-| 2 | [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) | Any To Any | 702 | 915 |
-| 3 | [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) | Text Generation | 19,361 | 1,218 |
-| 4 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Image Text To Text | 620,206 | 12,618 |
-| 5 | [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | Image Text To Text | 106,653 | 2,596 |
+| 1 | [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | Automatic Speech Recognition | 284,439 | 4,029 |
+| 2 | [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) | Any To Any | 6,204 | 1,021 |
+| 3 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Image Text To Text | 657,885 | 12,768 |
+| 4 | [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) | Text To Video | 3,198 | 713 |
+| 5 | [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) | Text Generation | 22,745 | 1,263 |
 
-<sub>Source: [Hugging Face Trending Models](https://huggingface.co/models?sort=trending) · Updated: 2026-12-31 UTC. Downloads reflect the Hub API reporting window.</sub>
+<sub>Source: [Hugging Face Trending Models](https://huggingface.co/models?sort=trending) · Updated: 2027-01-01 UTC. Downloads reflect the Hub API reporting window.</sub>
 <!-- TRENDING-AI-MODELS:END -->
 
 
